@@ -33,4 +33,5 @@ and launch this service from your main activity in the onCreate() method:
         startService(stickyService);
 ```
 
-So now, notifications are removed from notification tray!
+So now, notifications are removed from notification tray when the user swipe the app to kill it!
+You can of course add whatever you want inside the onTaskRemoved() method :+1: 
