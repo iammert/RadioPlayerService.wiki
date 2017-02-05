@@ -27,6 +27,10 @@ public class StickyService extends Service {
     }
 }
 ```
+Add it to your manifest (add it somewhere inbetween your <application> tags.)
+
+`<service android:name="StickyService"></service>`
+
 and launch this service from your main activity in the onCreate() method:
 ```Java
  Intent stickyService = new Intent(this, StickyService.class);
