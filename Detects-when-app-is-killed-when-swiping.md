@@ -27,7 +27,7 @@ public class StickyService extends Service {
     }
 }
 ```
-Add it to your manifest (add it somewhere inbetween your <application> tags.)
+Add it to your manifest (add it somewhere inbetween your `<application>` tags.)
 
 `<service android:name="StickyService"></service>`
 
