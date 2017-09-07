@@ -23,7 +23,9 @@ PendingIntent openPending = PendingIntent.getActivity(this, 0,
                 notificationIntent, 0);
 ```
 Also change your opening activity launch mode to "singleTop" in app Manifest to resume it's previous state
-eg:> 
+**eg:**
+
+
 `
         <activity android:name=".RadioMainActivity"
             android:theme="@style/AppThemeBar"
