@@ -22,5 +22,13 @@ and replace it with:
 PendingIntent openPending = PendingIntent.getActivity(this, 0,
                 notificationIntent, 0);
 ```
+Also change your opening activity launch mode to "singleTop" in app Manifest to resume it's previous state
+eg:
+`
+        <activity android:name=".RadioMainActivity"
+            android:theme="@style/AppThemeBar"
+            android:launchMode="singleTop"
+            android:configChanges="orientation|screenSize"/>
+`
 Here it is, now your notification opens the activity of your choice :+1: 
 
